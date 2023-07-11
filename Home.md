@@ -3,8 +3,8 @@ Welcome to the i2c USB Hub wiki!
 Have you ever wanted to control USB devices using an Arduino, ESP32, or Raspberry Pi? with the i2C USB Hub, you can! Turn on or off ports of the USB hub using i2c, as well as control indicator lights and set current limits per-port.
 
 ## Table of Contents (Alphabetical Order)
-* Design Notes: Information regarding the design and background of the system
-* Test Code: Description of an Arduino sketch that shows how to use the i2C USB Hub without any libraries
+* [Design Notes](https://github.com/JimHeaney/i2c-usb-hub/wiki/Design-Notes): Information regarding the design and background of the system
+* [Test Code](https://github.com/JimHeaney/i2c-usb-hub/wiki/Test-Code): Description of an Arduino sketch that shows how to use the i2C USB Hub without any libraries
 
 ## Support Me
 You can buy me a coffee [here](https://www.buymeacoffee.com/jimheaney)!
